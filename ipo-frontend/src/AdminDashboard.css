@@ -1,0 +1,112 @@
+.admin-dashboard {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.admin-dashboard h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.ipo-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.ipo-form input {
+  flex: 1 1 250px;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+}
+
+.ipo-form button {
+  background-color: #27ac23;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  flex: 1 1 150px;
+}
+
+.ipo-form button:hover {
+  background-color: #219a1f;
+}
+
+.ipo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.ipo-table th,
+.ipo-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.ipo-table th {
+  background-color: #27ac23;
+  color: white;
+}
+
+.ipo-table button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+
+.ipo-table button:hover {
+  background-color: #d32f2f;
+}
+
+.ipo-table button:nth-child(1) {
+  background-color: #1976d2;
+}
+
+.ipo-table button:nth-child(1):hover {
+  background-color: #1565c0;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.component-2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 96px;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: 0;
+}

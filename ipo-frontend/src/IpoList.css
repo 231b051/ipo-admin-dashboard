@@ -1,0 +1,142 @@
+/* Base container */
+.ipo-list-container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+  background-color: #d2e8f3;
+  color: #000;
+}
+
+.ipo-list-title {
+  font-size: 96px;
+  font-weight: 600;
+  line-height: 100%;
+  margin-bottom: 2rem;
+}
+
+/* Card */
+.ipo-card {
+  background-color: #f9f9f9;
+  border: 1px solid #fcbf7d;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.ipo-card:hover {
+  transform: scale(1.02);
+}
+
+.ipo-card h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.ipo-card p {
+  font-size: 18px;
+  margin: 0.25rem 0;
+}
+
+/* Buttons */
+.apply-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.apply-button:hover {
+  background-color: #0056b3;
+}
+
+.details-btn {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #555;
+  color: white;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.details-btn:hover {
+  background-color: #333;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.controls input,
+.controls select {
+  flex: 1 1 200px;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+  .ipo-list-title {
+    font-size: 72px;
+  }
+
+  .ipo-card h2 {
+    font-size: 28px;
+  }
+
+  .ipo-card p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ipo-list-container {
+    padding: 1rem;
+  }
+
+  .ipo-list-title {
+    font-size: 48px;
+  }
+
+  .ipo-card {
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  .ipo-card h2 {
+    font-size: 24px;
+  }
+
+  .ipo-card p {
+    font-size: 14px;
+  }
+
+  .apply-button {
+    width: 100%;
+    padding: 0.5rem;
+    font-size: 1rem;
+  }
+
+  .search-input,
+  .status-select {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.5rem 0.75rem;
+    margin-bottom: 0.75rem;
+    box-sizing: border-box;
+  }
+}
