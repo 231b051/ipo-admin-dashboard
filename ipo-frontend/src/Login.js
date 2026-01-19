@@ -2,41 +2,37 @@ import React, { useState } from 'react';
 import './Login.css';
 
 function Login({ onLogin }) {
-  const [username, setUsername] = useState('');
+  const [name, setName] = useState('');
   const [password, setPassword] = useState('');
-  const [error, setError] = useState('');
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
-   
-    if (username === 'ankit' && password === 'ankit123') {
+    if (name && password) {
       onLogin();
     } else {
-      setError('Invalid username or password');
+      alert("Please enter both Name and Password.");
     }
   };
 
   return (
-    <div className="login-container">
+    <div className="admin-login-container">
       <h2>Admin Login</h2>
       <form onSubmit={handleSubmit}>
         <input
           type="text"
-          placeholder="Username"
-          value={username}
-          onChange={(e) => setUsername(e.target.value)}
+          placeholder="Enter Name"
+          value={name}
+          onChange={(e) => setName(e.target.value)}
           required
         />
         <input
           type="password"
-          placeholder="Password"
+          placeholder="Enter Password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           required
         />
         <button type="submit">Login</button>
-        {error && <p className="error">{error}</p>}
       </form>
     </div>
   );
